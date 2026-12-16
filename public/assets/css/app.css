@@ -2083,12 +2083,12 @@ textarea.form-control { resize: vertical; min-height: 88px; line-height: 1.55; }
 .auth-logo {
     width: 178px;
     height: 178px;
-    border-radius: 16px;
+    border-radius: 50%;
     object-fit: contain;
     margin: 0 auto 22px;
     background: #fff;
     box-shadow: 0 18px 44px rgba(0, 20, 60, .35);
-    padding: 12px;
+    padding: 16px;
 }
 .auth-eyebrow {
     display: block;
@@ -2225,7 +2225,7 @@ textarea.form-control { resize: vertical; min-height: 88px; line-height: 1.55; }
 .splash-logo {
     width: clamp(140px, 15vw, 225px);
     height: clamp(140px, 15vw, 225px);
-    border-radius: 20px;
+    border-radius: 50%;
     object-fit: contain;
     background: #fff;
     box-shadow: 0 24px 70px rgba(0, 12, 40, .45), 0 0 0 10px rgba(255,255,255,.07);
@@ -2419,7 +2419,7 @@ textarea.form-control { resize: vertical; min-height: 88px; line-height: 1.55; }
     .auth-body { padding: 18px; }
     .auth-card { grid-template-columns: 1fr; min-height: auto; max-width: 520px; }
     .auth-visual { min-height: 250px; padding: 26px; }
-    .auth-logo { width: 105px; height: 105px; margin-bottom: 10px; border-radius: 12px; padding: 8px; }
+    .auth-logo { width: 105px; height: 105px; margin-bottom: 10px; border-radius: 50%; padding: 8px; }
     .auth-visual-content h1 { font-size: 30px; }
     .auth-visual-content p { font-size: 12px; }
     .auth-eyebrow { font-size: 12px; }
@@ -2527,7 +2527,7 @@ textarea.form-control { resize: vertical; min-height: 88px; line-height: 1.55; }
     .auth-form-side { padding: 28px 22px 26px; }
     .auth-form-head h2 { font-size: 30px; }
     .auth-visual { min-height: 210px; }
-    .auth-logo { width: 88px; height: 88px; border-radius: 10px; padding: 6px; }
+    .auth-logo { width: 88px; height: 88px; border-radius: 50%; padding: 6px; }
     .auth-visual-content h1 { font-size: 26px; }
     .auth-demo-hint { display: none; }
 
