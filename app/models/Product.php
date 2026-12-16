@@ -35,14 +35,25 @@ class Product extends Model
         return $this->fetchAll($sql, $params);
     }
 
-    public function available(): array
+    public function available(array $filters = []): array
     {
+        $where = "p.status = 'active' AND p.stock > 0";
+        $params = [];
+
+        if (!empty($filters['category_id'])) {
+            $ids = (array) $filters['category_id'];
+            $placeholders = implode(',', array_fill(0, count($ids), '?'));
+            $where .= " AND p.category_id IN ($placeholders)";
+            $params = array_merge($params, array_map('intval', $ids));
+        }
+
         return $this->fetchAll(
             "SELECT p.*, c.name AS category_name
              FROM products p
              LEFT JOIN categories c ON c.id = p.category_id
-             WHERE p.status = 'active' AND p.stock > 0
-             ORDER BY c.name ASC, p.name ASC"
+             WHERE $where
+             ORDER BY c.name ASC, p.name ASC",
+            $params
         );
     }
 

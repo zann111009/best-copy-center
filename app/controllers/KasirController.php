@@ -13,7 +13,7 @@ class KasirController extends Controller
         $transactionModel = new Transaction();
 
         $categories = $categoryModel->all();
-        $products = array_map([$productModel, 'toApi'], $productModel->available());
+        $products = array_map([$productModel, 'toApi'], $productModel->available(['category_id' => [1, 2]]));
 
         $todayStats = $transactionModel->getSummary(
             ['start' => date('Y-m-d'), 'end' => date('Y-m-d')],

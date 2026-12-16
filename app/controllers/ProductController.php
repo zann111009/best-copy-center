@@ -35,7 +35,7 @@ class ProductController extends Controller
         Auth::requireLogin();
         $productModel = new Product();
         $categoryModel = new Category();
-        $products = array_map([$productModel, 'toApi'], $productModel->available());
+        $products = array_map([$productModel, 'toApi'], $productModel->available(['category_id' => [1, 2]]));
 
         $this->success('Daftar produk dimuat.', [
             'products'   => $products,
