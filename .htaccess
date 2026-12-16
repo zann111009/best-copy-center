@@ -1,0 +1,8 @@
+Options -Indexes
+
+# Tolak akses langsung ke folder sensitif.
+RedirectMatch 403 ^/(app|config|database|storage|vendor)(/|$)
+
+<FilesMatch "\.(sql|log|ini|md)$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,10 @@
+/vendor
+/storage/logs/*.log
+!/storage/logs/.gitkeep
+/public/assets/uploads
+/config/database.local.php
+.env
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
